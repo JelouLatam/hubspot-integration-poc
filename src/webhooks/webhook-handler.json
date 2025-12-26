@@ -1,0 +1,54 @@
+{
+    "uid": "jelou_webhooks",
+    "type": "webhooks",
+    "config": {
+      "subscriptions": {
+        "tickets": [
+            {
+                "eventType": "ticket.creation",
+                "active": true
+              },
+              {
+                "eventType": "ticket.propertyChange",
+                "propertyName": "hubspot_owner_id",
+                "active": true
+              },
+              {
+                "eventType": "ticket.propertyChange",
+                "propertyName": "hs_pipeline_stage",
+                "active": true
+              },
+              {
+                "eventType": "ticket.deletion",
+                "active": true
+              }
+          ],
+          "conversations": [
+            {
+                "eventType": "conversation.creation",
+                "active": true
+              },
+              {
+                "eventType": "conversation.privacyDeletion",
+                "active": true
+              },
+              {
+                "eventType": "conversation.deletion",
+                "active": true
+              },
+              {
+                "eventType": "conversation.propertyChange",
+                "active": true
+              },
+              {
+                "eventType": "conversation.newMessage",
+                "active": true
+              }
+          ]
+      },
+      "settings": {
+        "targetUrl": "https://chatbot.jelou.ai/v1/hubspot/webhook",
+        "maxConcurrentRequests": 10
+      }
+    }
+  }

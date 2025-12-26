@@ -1,0 +1,43 @@
+{
+  "uid": "jelou-helpdesk-integration",
+  "type": "app",
+  "config": {
+    "name": "Jelou Help Desk Integration",
+    "description": "Integración bidireccional entre Jelou y HubSpot para gestión de tickets de soporte",
+    "logo": "app/logo.png",
+    "distribution": "marketplace",
+    "auth": {
+      "type": "oauth",
+      "redirectUrls": [
+        "https://api.jelou.ai/v1/hubspot/oauth/callback"
+      ],
+      "requiredScopes": [
+        "conversations.custom_channels.read",
+        "conversations.custom_channels.write",
+        "conversations.read",
+        "crm.objects.contacts.write",
+        "oauth"
+      ],
+      "optionalScopes": [
+        "conversations.write",
+        "crm.objects.contacts.read",
+        "tickets",
+        "crm.lists.read",
+        "tickets"
+      ]
+    },
+    "support": {
+      "supportEmail": "jonathan+test@emailhook.site",
+      "documentationUrl": "https://docs.jelou.ai/",
+      "supportUrl": "https://help.jelou.ai/"
+    },
+    "permittedUrls": {
+      "fetch": [
+        "https://api.hubapi.com",
+        "https://api.jelou.ai/v1/hubspot/oauth/callback"
+      ],
+      "iframe": [],
+      "img": []
+    }
+  }
+}
