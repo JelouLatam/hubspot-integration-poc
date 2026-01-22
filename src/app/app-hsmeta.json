@@ -9,7 +9,7 @@
     "auth": {
       "type": "oauth",
       "redirectUrls": [
-        "https://api.jelou.ai/v1/hubspot/oauth/callback"
+        "https://api.jelou.dev/v1/hubspot/oauth/callback"
       ],
       "requiredScopes": [
         "conversations.custom_channels.read",
@@ -27,14 +27,14 @@
       ]
     },
     "support": {
-      "supportEmail": "jonathan+test@emailhook.site",
+      "supportEmail": "dev+test@emailhook.site",
       "documentationUrl": "https://docs.jelou.ai/",
       "supportUrl": "https://help.jelou.ai/"
     },
     "permittedUrls": {
       "fetch": [
         "https://api.hubapi.com",
-        "https://api.jelou.ai/v1/hubspot/oauth/callback"
+        "https://api.jelou.dev/v1/hubspot/oauth/callback"
       ],
       "iframe": [],
       "img": []
